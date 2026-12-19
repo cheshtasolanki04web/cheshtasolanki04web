@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Cheshta 👋
 
-<!--
-**cheshtasolanki04web/cheshtasolanki04web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final Year Electronics and Communication Engineering student.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Studying ECE (Final Year)
+- 🔭 Currently learning: Embedded Systems & Project Making
+- 🌱 Building projects and improving my skills
+- 📫 Reach me: cheshtasolanki04@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Languages: C, Python, Embedded C
+- Tools: Git, GitHub, Arduino, ESP32
+- Interests: Embedded Systems, IoT
+
+## Projects
+### 💧 [Arduino Water Tank Controller](https://github.com/cheshtasolanki04web/Arduino-water-tank-controller)
+Automatic water tank level controller using Arduino UNO, ultrasonic sensor and relay. Pump turns ON at 20% and OFF at 95% with LED indication.
